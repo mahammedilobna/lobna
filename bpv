@@ -1,0 +1,13 @@
+import numpy as np 
+import pandas as pd
+import matplotlip.pyolot as plt 
+import seborn as sns
+# create data 
+data = { "plant" : [ "rose" , "tulip" ,"lily" ] "height" : [ 20,30,25 ] }
+df = pd.dataframe( data ) 
+# display data 
+print (df) 
+# create a graph 
+sns.barplot(x="plant", y="height" , data=df)
+plt.title("plant height" )
+plt.show() 
